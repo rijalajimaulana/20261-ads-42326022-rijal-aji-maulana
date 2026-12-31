@@ -2,19 +2,22 @@ import React from 'react'
 "use client";
 import { useEffect } from "react";
 
-export default function Tugas1a() {
+export default function Tugas1b() {
   useEffect(() => {
-    const panjang = 10;
-    const lebar = 5;
+    const angka = 7;
+    let jenis = "";
     
-    const luas = panjang * lebar;
-    const keliling = 2 * (panjang + lebar);
+    if (angka % 2 === 0) {
+      jenis = "genap";
+    } else {
+      jenis = "ganjil";
+    }
     
-    console.log(`Persegi panjang dengan panjang sisi ${panjang} dan ${lebar} memiliki luas ${luas} dan keliling ${keliling}.`);
+    console.log(`Angka ${angka} merupakan bilangan ${jenis}.`);
   }, []);
 
-  return 
-  <div>
-    <p>luas keliling dan persegi</p>
+  return <div>
+    
   </div>;
 }
+
